@@ -1,0 +1,35 @@
+# Local tools, personal configuration and runtime traces
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.log
+*.jsonl
+*.jkr
+*.lock
+*.prof
+*.test
+coverage.*
+/work/choose-deck-handoff.json
+/work/bot-isolated.txt
+
+# Outputs from local builds and third-party software
+/work/release-*/
+/work/v411/balatrobot
+/work/experiments/*.out
+/work/liblovely*
+/work/automods/smods/
+/work/automods/lovely/
+/work/automods/.smods-*/
+/work/automods/balatrobot/logs/
+/work/automods/balatrobot/*.log
+*.zip
+*.tar.gz
+*.dylib
+*.so
+*.dll
+*.exe
+*.app/
+*.dSYM/

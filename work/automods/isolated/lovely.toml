@@ -1,0 +1,17 @@
+[manifest]
+version = "1.0.0"
+dump_lua = false
+priority = -100
+
+[[patches]]
+[patches.pattern]
+target = "main.lua"
+pattern = 'require "engine/object"'
+position = "before"
+match_indent = true
+payload = '''
+love.filesystem.setIdentity("BalatroBot-Auto")
+assert(love.filesystem.getSaveDirectory():match("BalatroBot%-Auto$"))
+print("Bot save: " .. love.filesystem.getSaveDirectory())
+love.filesystem.write("bot-isolated.txt", love.filesystem.getSaveDirectory())
+'''
